@@ -1,7 +1,5 @@
 # Phantom-based characterization of fluorescence imaging for DIEP-flap perfusion assessment
 Analysis code supporting the manuscript:
-
-Phantom-based characterization of open-field indocyanine green fluorescence imaging for deep inferior epigastric perforator flap perfusion assessment
 The analyses characterize five commercially available systems at manufacturer-recommended and DIEP-relevant working distances. They cover field-of-view uniformity, spatial distortion, concentration and depth sensitivity, ambient-light sensitivity, spatial resolution, depth of field, and radiometric emitter target response.
 
 ## Repository status
@@ -18,5 +16,4 @@ Input paths and analysis settings are specified in the relevant analysis script.
 Selected analyses use code from [QUEL-QAL](https://github.com/QUEL-Imaging/quel-qal). Supplied QUEL files retain their original code and are identified by the `qal_` prefix, with the source and download date recorded.
 
 ## Author
-Olivier Paping  
-St. Antonius Hospital and Amsterdam UMC
+Olivier Paping, St. Antonius Hospital and Amsterdam UMC.
