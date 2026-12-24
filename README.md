@@ -1,7 +1,7 @@
 # Phantom-based characterization of fluorescence imaging for DIEP-flap perfusion assessment
 Analysis code supporting the manuscript:
 
-**Phantom-based characterization of open-field indocyanine green fluorescence imaging for deep inferior epigastric perforator flap perfusion assessment**
+Phantom-based characterization of open-field indocyanine green fluorescence imaging for deep inferior epigastric perforator flap perfusion assessment
 The analyses characterize five commercially available systems at manufacturer-recommended and DIEP-relevant working distances. They cover field-of-view uniformity, spatial distortion, concentration and depth sensitivity, ambient-light sensitivity, spatial resolution, depth of field, and radiometric emitter target response.
 
 ## Repository status
